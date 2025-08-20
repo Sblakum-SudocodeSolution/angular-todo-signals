@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "id": "6ff6",
+      "name": "Sidhdharth",
+      "email": "sid@gmail.com",
+      "age": "23",
+      "gender": "M"
+    },
+    {
+      "name": "test",
+      "email": "test",
+      "age": "test",
+      "gender": "female",
+      "id": "c53a"
+    }
+  ]
+}
